@@ -58,40 +58,27 @@ donnera un rendu encore plus net.
 
 ## Photos
 
-Les fiches produits utilisent des **photos d'illustration** libres de droits issues de
-[Pixabay](https://pixabay.com/) (licence Pixabay : usage commercial autorisé, sans attribution obligatoire).
-Elles portent la mention « Photo d'illustration » sur le site. Les plats sans photo (riz, boissons, Bouzelouf)
-gardent les illustrations au trait de la maison (`components/illustrations/DishArt.tsx`).
+**Photos du restaurant** (fournies par Meat Love) : burgers, Épaule d'agneau, Lamb Tchang, Collier d'agneau,
+Bouzelouf, tiramisu, boissons, café, fond du hero (`public/images/hero.jpg`) et galerie (`public/images/gallery/`).
 
-Le fond du hero (`public/images/hero.jpg`) et la galerie (`public/images/gallery/`) sont des photos d'ambiance.
+**Photos d'illustration** (Pixabay, usage commercial autorisé) pour les plats encore sans photo : fichiers
+`public/images/menu/<id>.stock.jpg`, signalés « Photo d'illustration » sur le site. Riz : illustration au trait.
 
-**Pour passer aux vraies photos du restaurant**, il suffit de remplacer les fichiers en gardant les mêmes noms,
-puis de relancer `npm run build` :
-
-- `public/images/menu/<id-produit>.jpg|webp|png|avif` (identifiants dans `data/menu.ts`)
-- `public/images/gallery/*.jpg` (4 photos max, ordre alphabétique)
-- `public/images/hero.jpg`
-
-Le script `scripts/generate-image-manifest.mjs` les détecte automatiquement.
+Pour remplacer une photo d'illustration, déposer `public/images/menu/<id>.jpg` (identifiants dans `data/menu.ts`) :
+elle prend automatiquement le dessus sur le fichier `.stock`. Relancer `npm run build`.
+`scripts/generate-image-manifest.mjs` détecte les fichiers.
 
 Crédits des photos Pixabay :
 
 | Fichier | Photographe |
 | --- | --- |
-| `smoked-brisket-burger.jpg` | [m_krohn](https://pixabay.com/photos/burger-pulled-pork-grilled-6507710/) |
-| `classic-meat-burger.jpg` | [chris_muschard](https://pixabay.com/photos/burger-food-hamburger-meal-bun-6942015/) |
-| `chicken-burger.jpg` | [shouravsheikh](https://pixabay.com/photos/burger-spicy-healthy-food-chicken-4307719/) |
-| `epaule-agneau.jpg` | [OrcaTec](https://pixabay.com/photos/flesh-poultry-meal-yummy-1450955/) |
-| `lamb-tchang.jpg` | [limarga26](https://pixabay.com/photos/lamb-lamb-shank-steak-food-meal-3529588/) |
-| `collier-agneau.jpg` | [2SIF](https://pixabay.com/photos/pulao-lamb-chop-pulao-lamb-chop-7262662/) |
-| `poulet-fume.jpg` | [maliktabish](https://pixabay.com/photos/saji-roast-chicken-dinner-roasted-4954852/) |
-| `plat-poulet-grille.jpg` | [Rierosa222](https://pixabay.com/photos/chicken-steak-menu-food-lunch-2509164/) |
-| `pasta-fettuccine-alfredo.jpg` | [NickyZangess](https://pixabay.com/photos/pasta-fettuccine-noodles-cream-9783722/) |
-| `soupe-lentilles-corail.jpg` | [Alanyadk](https://pixabay.com/photos/turkish-food-soup-meze-alanya-1379238/) |
-| `soupe-champignons.jpg` | [ReinhardThrainer](https://pixabay.com/photos/soup-cream-soup-yummy-fresh-foam-4528707/) |
-| `bourek.jpg` | [tarina](https://pixabay.com/photos/borek-turkish-snack-fried-1205461/) |
-| `creme-brulee.jpg` | [freestocks-photos](https://pixabay.com/photos/food-drinks-cream-creme-brulee-2940496/) |
-| `tiramisu.jpg` | [Slava_web-designer](https://pixabay.com/photos/tiramisu-dessert-cake-food-cream-8503073/) |
+| `poulet-fume.stock.jpg` | [maliktabish](https://pixabay.com/photos/saji-roast-chicken-dinner-roasted-4954852/) |
+| `plat-poulet-grille.stock.jpg` | [Rierosa222](https://pixabay.com/photos/chicken-steak-menu-food-lunch-2509164/) |
+| `pasta-fettuccine-alfredo.stock.jpg` | [NickyZangess](https://pixabay.com/photos/pasta-fettuccine-noodles-cream-9783722/) |
+| `soupe-lentilles-corail.stock.jpg` | [Alanyadk](https://pixabay.com/photos/turkish-food-soup-meze-alanya-1379238/) |
+| `soupe-champignons.stock.jpg` | [ReinhardThrainer](https://pixabay.com/photos/soup-cream-soup-yummy-fresh-foam-4528707/) |
+| `bourek.stock.jpg` | [tarina](https://pixabay.com/photos/borek-turkish-snack-fried-1205461/) |
+| `creme-brulee.stock.jpg` | [freestocks-photos](https://pixabay.com/photos/food-drinks-cream-creme-brulee-2940496/) |
 
 ## Commande
 

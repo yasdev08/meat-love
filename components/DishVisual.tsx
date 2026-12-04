@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Product } from "@/data/menu";
-import { productPhoto } from "@/lib/images";
+import { isStockPhoto, productPhoto } from "@/lib/images";
 import { cn } from "@/lib/cn";
 import { DishArt } from "./illustrations/DishArt";
 
@@ -22,6 +22,7 @@ interface DishVisualProps {
  */
 export function DishVisual({ product, className, sizes = "(min-width: 1024px) 33vw, 100vw", priority, dramatic, label = true }: DishVisualProps) {
   const photo = productPhoto(product.id);
+  const stock = isStockPhoto(product.id);
 
   return (
     <div className={cn("relative isolate overflow-hidden bg-coal-850", className)}>
@@ -29,14 +30,14 @@ export function DishVisual({ product, className, sizes = "(min-width: 1024px) 33
         <>
           <Image
             src={photo}
-            alt={`${product.name} — photo d'illustration`}
+            alt={stock ? `${product.name} — photo d'illustration` : product.name}
             fill
             sizes={sizes}
             priority={priority}
             className="object-cover transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.05]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-coal-950/70 via-transparent to-transparent" />
-          {label ? (
+          {label && stock ? (
             <span className="absolute top-3 left-3 rounded-full bg-coal-950/65 px-2.5 py-1 text-[0.65rem] tracking-wide text-cream/80 backdrop-blur">
               Photo d&apos;illustration
             </span>

@@ -233,6 +233,13 @@ const artTiles: GalleryTile[] = [
 ];
 const tileSpans = ["col-span-2 row-span-2", "", "", "md:col-span-2"];
 
+// Légendes des photos de galerie, par nom de fichier (sans extension).
+const galleryCaptions: Record<string, string> = {
+  "01-viande-mijotee": "Le feu, la viande, l'amour",
+  "02-hmiss": "Hmiss offert",
+};
+const captionFor = (src: string) => galleryCaptions[src.split("/").pop()!.replace(/\.[^.]+$/, "")] ?? "Meat Love";
+
 export function Gallery() {
   const photos: GalleryTile[] = galleryPhotos.slice(0, 4).map((src) => ({ kind: "photo", src }));
   const tiles = [...photos, ...artTiles].slice(0, Math.max(4, photos.length));
@@ -255,13 +262,15 @@ export function Gallery() {
                 <>
                   <Image
                     src={tile.src}
-                    alt="Grillades au charbon — photo d'ambiance"
+                    alt={`Meat Love — ${captionFor(tile.src)}`}
                     fill
                     sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover transition-transform duration-[1400ms] ease-out-expo group-hover:scale-105"
                   />
                   <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-coal-950/80 via-coal-950/10 to-transparent" />
-                  <p className="relative font-serif text-4xl leading-none italic sm:text-5xl">Grillades au charbon</p>
+                  <p className={cn("relative font-serif leading-none italic", i === 0 ? "text-4xl sm:text-5xl" : "text-2xl sm:text-3xl")}>
+                    {captionFor(tile.src)}
+                  </p>
                 </>
               ) : (
                 <>
@@ -273,7 +282,6 @@ export function Gallery() {
             </Reveal>
           ))}
         </div>
-        {photos.length > 0 ? <p className="mt-4 text-xs text-smoke">Photos d&apos;ambiance non contractuelles.</p> : null}
       </div>
     </section>
   );
