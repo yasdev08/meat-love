@@ -58,7 +58,7 @@ donnera un rendu encore plus net.
 
 ## Photos
 
-**Photos du restaurant** (fournies par Meat Love) : burgers, pâtes Alfredo, Épaule d'agneau, Lamb Tchang, Collier d'agneau,
+**Photos du restaurant** (fournies par Meat Love) : burgers, pâtes Alfredo, soupes, bourek, crème brûlée, Épaule d'agneau, Lamb Tchang, Collier d'agneau,
 Bouzelouf, tiramisu, boissons, café, fond du hero (`public/images/hero.jpg`) et galerie (`public/images/gallery/`).
 
 **Photos d'illustration** (Pixabay, usage commercial autorisé) pour les plats encore sans photo : fichiers
@@ -74,10 +74,6 @@ Crédits des photos Pixabay :
 | --- | --- |
 | `poulet-fume.stock.jpg` | [maliktabish](https://pixabay.com/photos/saji-roast-chicken-dinner-roasted-4954852/) |
 | `plat-poulet-grille.stock.jpg` | [Rierosa222](https://pixabay.com/photos/chicken-steak-menu-food-lunch-2509164/) |
-| `soupe-lentilles-corail.stock.jpg` | [Alanyadk](https://pixabay.com/photos/turkish-food-soup-meze-alanya-1379238/) |
-| `soupe-champignons.stock.jpg` | [ReinhardThrainer](https://pixabay.com/photos/soup-cream-soup-yummy-fresh-foam-4528707/) |
-| `bourek.stock.jpg` | [tarina](https://pixabay.com/photos/borek-turkish-snack-fried-1205461/) |
-| `creme-brulee.stock.jpg` | [freestocks-photos](https://pixabay.com/photos/food-drinks-cream-creme-brulee-2940496/) |
 
 ## Commande
 
