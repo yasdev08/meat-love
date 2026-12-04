@@ -58,7 +58,7 @@ donnera un rendu encore plus net.
 
 ## Photos
 
-**Photos du restaurant** (fournies par Meat Love) : burgers, Épaule d'agneau, Lamb Tchang, Collier d'agneau,
+**Photos du restaurant** (fournies par Meat Love) : burgers, pâtes Alfredo, Épaule d'agneau, Lamb Tchang, Collier d'agneau,
 Bouzelouf, tiramisu, boissons, café, fond du hero (`public/images/hero.jpg`) et galerie (`public/images/gallery/`).
 
 **Photos d'illustration** (Pixabay, usage commercial autorisé) pour les plats encore sans photo : fichiers
@@ -74,7 +74,6 @@ Crédits des photos Pixabay :
 | --- | --- |
 | `poulet-fume.stock.jpg` | [maliktabish](https://pixabay.com/photos/saji-roast-chicken-dinner-roasted-4954852/) |
 | `plat-poulet-grille.stock.jpg` | [Rierosa222](https://pixabay.com/photos/chicken-steak-menu-food-lunch-2509164/) |
-| `pasta-fettuccine-alfredo.stock.jpg` | [NickyZangess](https://pixabay.com/photos/pasta-fettuccine-noodles-cream-9783722/) |
 | `soupe-lentilles-corail.stock.jpg` | [Alanyadk](https://pixabay.com/photos/turkish-food-soup-meze-alanya-1379238/) |
 | `soupe-champignons.stock.jpg` | [ReinhardThrainer](https://pixabay.com/photos/soup-cream-soup-yummy-fresh-foam-4528707/) |
 | `bourek.stock.jpg` | [tarina](https://pixabay.com/photos/borek-turkish-snack-fried-1205461/) |
@@ -122,3 +121,4 @@ Aucune configuration d'hébergement n'existait dans le dépôt. Le site est 100 
 3. Déployer, puis relier le nom de domaine du restaurant.
 
 Toute plateforme qui exécute Node.js 20.9+ convient aussi : `npm run build` puis `npm run start`.
+

@@ -237,6 +237,8 @@ const tileSpans = ["col-span-2 row-span-2", "", "", "md:col-span-2"];
 const galleryCaptions: Record<string, string> = {
   "01-viande-mijotee": "Le feu, la viande, l'amour",
   "02-hmiss": "Hmiss offert",
+  "03-short-ribs": "Short ribs",
+  "04-metbal": "Metbal offert",
 };
 const captionFor = (src: string) => galleryCaptions[src.split("/").pop()!.replace(/\.[^.]+$/, "")] ?? "Meat Love";
 

@@ -2,7 +2,6 @@
   "menu": {
     "bourek": "/images/menu/bourek.stock.jpg",
     "creme-brulee": "/images/menu/creme-brulee.stock.jpg",
-    "pasta-fettuccine-alfredo": "/images/menu/pasta-fettuccine-alfredo.stock.jpg",
     "plat-poulet-grille": "/images/menu/plat-poulet-grille.stock.jpg",
     "poulet-fume": "/images/menu/poulet-fume.stock.jpg",
     "soupe-champignons": "/images/menu/soupe-champignons.stock.jpg",
@@ -17,6 +16,7 @@
     "eau": "/images/menu/eau.jpg",
     "epaule-agneau": "/images/menu/epaule-agneau.jpg",
     "lamb-tchang": "/images/menu/lamb-tchang.jpg",
+    "pasta-fettuccine-alfredo": "/images/menu/pasta-fettuccine-alfredo.jpg",
     "pepsi": "/images/menu/pepsi.jpg",
     "smoked-brisket-burger": "/images/menu/smoked-brisket-burger.jpg",
     "tiramisu": "/images/menu/tiramisu.jpg"
@@ -24,7 +24,6 @@
   "stock": [
     "bourek",
     "creme-brulee",
-    "pasta-fettuccine-alfredo",
     "plat-poulet-grille",
     "poulet-fume",
     "soupe-champignons",
@@ -32,7 +31,9 @@
   ],
   "gallery": [
     "/images/gallery/01-viande-mijotee.jpg",
-    "/images/gallery/02-hmiss.jpg"
+    "/images/gallery/02-hmiss.jpg",
+    "/images/gallery/03-short-ribs.jpg",
+    "/images/gallery/04-metbal.jpg"
   ],
   "hero": "/images/hero.jpg"
 }
