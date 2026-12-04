@@ -8,6 +8,7 @@
 
 export type CategoryId =
   | "entrees-chaudes"
+  | "entrees-froides"
   | "burgers"
   | "viandes-fumees"
   | "poulet-pasta"
@@ -90,6 +91,11 @@ export const categories: readonly Category[] = [
     tagline: "Pour ouvrir l'appétit.",
   },
   {
+    id: "entrees-froides",
+    name: "Entrées froides & salades",
+    tagline: "Fraîcheur et partage.",
+  },
+  {
     id: "burgers",
     name: "Burgers",
     tagline: "Smashés, servis chauds.",
@@ -122,11 +128,12 @@ export const categories: readonly Category[] = [
   },
 ];
 
-const lambPacks: readonly PackOption[] = [
-  { id: "pack-2", label: "Pack 2", price: 7000 },
-  { id: "pack-3", label: "Pack 3", price: 8000 },
-  { id: "pack-4", label: "Pack 4", price: 9000 },
-  { id: "pack-6", label: "Pack 6", price: 12000 },
+// Packs selon le nombre de personnes (carte imprimée : « Pack 2 personne »…).
+const smokedPacks: readonly PackOption[] = [
+  { id: "pack-2", label: "Pack 2 personnes", price: 7000 },
+  { id: "pack-3", label: "Pack 3 personnes", price: 8000 },
+  { id: "pack-4", label: "Pack 4 personnes", price: 9000 },
+  { id: "pack-6", label: "Pack 6 personnes", price: 12000 },
 ];
 
 export const products: readonly Product[] = [
@@ -136,16 +143,24 @@ export const products: readonly Product[] = [
     id: "soupe-lentilles-corail",
     name: "Soupe de lentilles corail",
     category: "entrees-chaudes",
-    price: 450,
+    price: 550,
     visual: "soup",
   },
   {
     id: "soupe-champignons",
     name: "Soupe de champignons",
     category: "entrees-chaudes",
-    price: 700,
+    price: 750,
     visual: "soup",
   },
+
+  // ENTRÉES FROIDES & SALADES
+  { id: "hmiss", name: "Hmiss", category: "entrees-froides", price: 450, visual: "soup" },
+  { id: "houmous", name: "Houmous", category: "entrees-froides", price: 650, visual: "soup" },
+  { id: "metbal", name: "Metbal", category: "entrees-froides", price: 600, visual: "soup" },
+  { id: "salade-grecque", name: "Salade grecque", category: "entrees-froides", price: 450, visual: "soup" },
+  { id: "coleslaw", name: "Coleslaw", category: "entrees-froides", price: 400, visual: "soup" },
+  { id: "salade-cesar", name: "Salade César", category: "entrees-froides", price: 1350, visual: "soup" },
 
   // BURGERS
   {
@@ -180,7 +195,7 @@ export const products: readonly Product[] = [
     name: "Épaule d'agneau",
     category: "viandes-fumees",
     price: 7000,
-    packs: lambPacks,
+    packs: smokedPacks,
     visual: "lamb-shoulder",
     signature: true,
   },
@@ -189,7 +204,7 @@ export const products: readonly Product[] = [
     name: "Lamb Tchang",
     category: "viandes-fumees",
     price: 7000,
-    packs: lambPacks,
+    packs: smokedPacks,
     visual: "lamb-shank",
   },
   {
@@ -197,8 +212,26 @@ export const products: readonly Product[] = [
     name: "Collier d'agneau",
     category: "viandes-fumees",
     price: 7000,
-    packs: lambPacks,
+    packs: smokedPacks,
     visual: "lamb-neck",
+  },
+  {
+    id: "short-ribs",
+    name: "Short Ribs",
+    nameAr: "أضلع العجل",
+    category: "viandes-fumees",
+    price: 7000,
+    packs: smokedPacks,
+    visual: "lamb-neck",
+  },
+  {
+    id: "brisket",
+    name: "Brisket",
+    nameAr: "برسكيت",
+    category: "viandes-fumees",
+    price: 7000,
+    packs: smokedPacks,
+    visual: "lamb-shoulder",
   },
   {
     id: "bouzelouf",
@@ -231,7 +264,7 @@ export const products: readonly Product[] = [
     id: "pasta-fettuccine-alfredo",
     name: "Pasta Fettuccine Alfredo",
     category: "poulet-pasta",
-    price: 1500,
+    price: 1550,
     visual: "pasta",
   },
 

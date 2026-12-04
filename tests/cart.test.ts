@@ -81,7 +81,7 @@ test("order message lists names, quantities, packs, prices and total — and is 
     [
       "Bonjour Meat Love, je souhaite commander :",
       "",
-      "• 1 × Collier d'agneau — Pack 4 : 9 000 DA",
+      "• 1 × Collier d'agneau — Pack 4 personnes : 9 000 DA",
       "• 2 × Chicken Burger : 1 500 DA",
       "",
       "Total articles : 10 500 DA",
@@ -119,7 +119,7 @@ test("checkout details are validated and included in the order message", () => {
       "Adresse : Cité 100 logements, bloc B",
       "Heure : 20:30",
       "",
-      "• 1 × Épaule d'agneau — Pack 3 : 8 000 DA",
+      "• 1 × Épaule d'agneau — Pack 3 personnes : 8 000 DA",
       "",
       "Total articles : 8 000 DA",
       "",

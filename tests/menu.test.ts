@@ -7,8 +7,16 @@ import { formatDA } from "../lib/format";
 const SOURCE: Record<string, Array<[name: string, price: number, ar?: string]>> = {
   "Entrées chaudes": [
     ["Bourek", 250],
-    ["Soupe de lentilles corail", 450],
-    ["Soupe de champignons", 700],
+    ["Soupe de lentilles corail", 550],
+    ["Soupe de champignons", 750],
+  ],
+  "Entrées froides & salades": [
+    ["Hmiss", 450],
+    ["Houmous", 650],
+    ["Metbal", 600],
+    ["Salade grecque", 450],
+    ["Coleslaw", 400],
+    ["Salade César", 1350],
   ],
   Burgers: [
     ["Chicken Burger", 750, "برغر دجاج"],
@@ -19,12 +27,14 @@ const SOURCE: Record<string, Array<[name: string, price: number, ar?: string]>> 
     ["Épaule d'agneau", 7000],
     ["Lamb Tchang", 7000],
     ["Collier d'agneau", 7000],
+    ["Short Ribs", 7000, "أضلع العجل"],
+    ["Brisket", 7000, "برسكيت"],
     ["Bouzelouf", 4500, "بوزلوف"],
   ],
   "Poulet & Pasta": [
     ["Plat de poulet grillé", 2100],
     ["Poulet fumé", 3300],
-    ["Pasta Fettuccine Alfredo", 1500],
+    ["Pasta Fettuccine Alfredo", 1550],
   ],
   Riz: [
     ["Riz blanc", 350, "أرز أبيض"],
@@ -58,19 +68,19 @@ test("every product, price and Arabic name matches the source menu — nothing a
     ar: p.nameAr,
   }));
   assert.deepEqual(actual, expected);
-  assert.equal(products.length, 22);
+  assert.equal(products.length, 30);
 });
 
-test("the three lamb dishes expose exactly Pack 2/3/4/6 at 7 000 / 8 000 / 9 000 / 12 000 DA", () => {
-  for (const id of ["epaule-agneau", "lamb-tchang", "collier-agneau"]) {
+test("the five pack dishes expose exactly Pack 2/3/4/6 personnes at 7 000 / 8 000 / 9 000 / 12 000 DA", () => {
+  for (const id of ["epaule-agneau", "lamb-tchang", "collier-agneau", "short-ribs", "brisket"]) {
     const p = getProduct(id)!;
     assert.deepEqual(
       p.packs?.map((pk) => [pk.label, pk.price]),
-      [["Pack 2", 7000], ["Pack 3", 8000], ["Pack 4", 9000], ["Pack 6", 12000]],
+      [["Pack 2 personnes", 7000], ["Pack 3 personnes", 8000], ["Pack 4 personnes", 9000], ["Pack 6 personnes", 12000]],
     );
   }
   const withPacks = products.filter((p) => p.packs).map((p) => p.id);
-  assert.deepEqual(withPacks, ["epaule-agneau", "lamb-tchang", "collier-agneau"]);
+  assert.deepEqual(withPacks, ["epaule-agneau", "lamb-tchang", "collier-agneau", "short-ribs", "brisket"]);
 });
 
 test("descriptions only where the source menu provides them", () => {
