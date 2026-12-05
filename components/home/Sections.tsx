@@ -75,10 +75,10 @@ export function Smokehouse() {
               eyebrow="Le fumoir"
               title={
                 <span id="fumoir-title">
-                  L&apos;agneau <span className="font-serif font-normal normal-case italic text-ember-bright">fumé</span>
+                  Le <span className="font-serif font-normal normal-case italic text-ember-bright">fumoir</span>
                 </span>
               }
-              intro={<p>Trois pièces d&apos;agneau, quatre packs, et toute la générosité de la table Meat Love.</p>}
+              intro={<p>Agneau, short ribs et brisket : des packs de 2 à 6 personnes, et toute la générosité de la table Meat Love.</p>}
             />
             <Reveal delay={120} className="mt-10">
               <blockquote className="border-l-2 border-ember pl-6 font-serif text-2xl leading-snug text-cream italic sm:text-[1.7rem]">
@@ -88,7 +88,7 @@ export function Smokehouse() {
 
             <Reveal delay={200} className="mt-10">
               <p className="pb-3 font-display text-sm font-bold uppercase tracking-[0.24em] text-ash" id="packs-caption">
-                Packs — Épaule, Tchang &amp; Collier d&apos;agneau
+                Packs — toutes les viandes fumées
               </p>
               <div className="overflow-hidden rounded-2xl border border-ivory/10">
                 <table aria-labelledby="packs-caption" className="w-full table-fixed text-left">
@@ -237,6 +237,8 @@ const tileSpans = ["col-span-2 row-span-2", "", "", "md:col-span-2"];
 const galleryCaptions: Record<string, string> = {
   "01-viande-mijotee": "Le feu, la viande, l'amour",
   "02-hmiss": "Hmiss offert",
+  "03-short-ribs": "Short ribs",
+  "04-metbal": "Metbal offert",
 };
 const captionFor = (src: string) => galleryCaptions[src.split("/").pop()!.replace(/\.[^.]+$/, "")] ?? "Meat Love";
 

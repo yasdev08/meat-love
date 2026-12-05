@@ -1,38 +1,46 @@
 {
   "menu": {
-    "bourek": "/images/menu/bourek.stock.jpg",
-    "creme-brulee": "/images/menu/creme-brulee.stock.jpg",
-    "pasta-fettuccine-alfredo": "/images/menu/pasta-fettuccine-alfredo.stock.jpg",
     "plat-poulet-grille": "/images/menu/plat-poulet-grille.stock.jpg",
     "poulet-fume": "/images/menu/poulet-fume.stock.jpg",
-    "soupe-champignons": "/images/menu/soupe-champignons.stock.jpg",
-    "soupe-lentilles-corail": "/images/menu/soupe-lentilles-corail.stock.jpg",
     "7-up": "/images/menu/7-up.jpg",
+    "bourek": "/images/menu/bourek.jpg",
     "bouzelouf": "/images/menu/bouzelouf.jpg",
+    "brisket": "/images/menu/brisket.jpg",
     "cafe": "/images/menu/cafe.jpg",
     "chicken-burger": "/images/menu/chicken-burger.jpg",
     "classic-meat-burger": "/images/menu/classic-meat-burger.jpg",
     "coca-cola": "/images/menu/coca-cola.jpg",
+    "coleslaw": "/images/menu/coleslaw.jpg",
     "collier-agneau": "/images/menu/collier-agneau.jpg",
+    "cotes-agneau": "/images/menu/cotes-agneau.jpg",
+    "creme-brulee": "/images/menu/creme-brulee.jpg",
     "eau": "/images/menu/eau.jpg",
     "epaule-agneau": "/images/menu/epaule-agneau.jpg",
+    "fettouch": "/images/menu/fettouch.jpg",
+    "hmiss": "/images/menu/hmiss.jpg",
+    "houmous": "/images/menu/houmous.jpg",
     "lamb-tchang": "/images/menu/lamb-tchang.jpg",
+    "metbal": "/images/menu/metbal.jpg",
+    "pasta-fettuccine-alfredo": "/images/menu/pasta-fettuccine-alfredo.jpg",
     "pepsi": "/images/menu/pepsi.jpg",
+    "riz-blanc": "/images/menu/riz-blanc.jpg",
+    "riz-jaune": "/images/menu/riz-jaune.jpg",
+    "salade-cesar": "/images/menu/salade-cesar.jpg",
+    "short-ribs": "/images/menu/short-ribs.jpg",
     "smoked-brisket-burger": "/images/menu/smoked-brisket-burger.jpg",
+    "soupe-champignons": "/images/menu/soupe-champignons.jpg",
+    "soupe-lentilles-corail": "/images/menu/soupe-lentilles-corail.jpg",
     "tiramisu": "/images/menu/tiramisu.jpg"
   },
   "stock": [
-    "bourek",
-    "creme-brulee",
-    "pasta-fettuccine-alfredo",
     "plat-poulet-grille",
-    "poulet-fume",
-    "soupe-champignons",
-    "soupe-lentilles-corail"
+    "poulet-fume"
   ],
   "gallery": [
     "/images/gallery/01-viande-mijotee.jpg",
-    "/images/gallery/02-hmiss.jpg"
+    "/images/gallery/02-hmiss.jpg",
+    "/images/gallery/03-short-ribs.jpg",
+    "/images/gallery/04-metbal.jpg"
   ],
   "hero": "/images/hero.jpg"
 }

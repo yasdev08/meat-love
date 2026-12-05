@@ -8,6 +8,7 @@
 
 export type CategoryId =
   | "entrees-chaudes"
+  | "entrees-froides"
   | "burgers"
   | "viandes-fumees"
   | "poulet-pasta"
@@ -90,6 +91,11 @@ export const categories: readonly Category[] = [
     tagline: "Pour ouvrir l'appétit.",
   },
   {
+    id: "entrees-froides",
+    name: "Entrées froides & salades",
+    tagline: "Fraîcheur et partage.",
+  },
+  {
     id: "burgers",
     name: "Burgers",
     tagline: "Smashés, servis chauds.",
@@ -122,30 +128,41 @@ export const categories: readonly Category[] = [
   },
 ];
 
-const lambPacks: readonly PackOption[] = [
-  { id: "pack-2", label: "Pack 2", price: 7000 },
-  { id: "pack-3", label: "Pack 3", price: 8000 },
-  { id: "pack-4", label: "Pack 4", price: 9000 },
-  { id: "pack-6", label: "Pack 6", price: 12000 },
+// Packs selon le nombre de personnes (carte imprimée : « Pack 2 personne »…).
+const smokedPacks: readonly PackOption[] = [
+  { id: "pack-2", label: "Pack 2 personnes", price: 7000 },
+  { id: "pack-3", label: "Pack 3 personnes", price: 8000 },
+  { id: "pack-4", label: "Pack 4 personnes", price: 9000 },
+  { id: "pack-6", label: "Pack 6 personnes", price: 12000 },
 ];
 
 export const products: readonly Product[] = [
   // ENTRÉES CHAUDES
-  { id: "bourek", name: "Bourek", category: "entrees-chaudes", price: 250, visual: "bourek" },
+  { id: "bourek", name: "Bourek", nameAr: "بوراك", category: "entrees-chaudes", price: 250, visual: "bourek" },
   {
     id: "soupe-lentilles-corail",
     name: "Soupe de lentilles corail",
+    nameAr: "شوربة العدس",
     category: "entrees-chaudes",
-    price: 450,
+    price: 550,
     visual: "soup",
   },
   {
     id: "soupe-champignons",
     name: "Soupe de champignons",
+    nameAr: "شوربة الفطر",
     category: "entrees-chaudes",
-    price: 700,
+    price: 750,
     visual: "soup",
   },
+
+  // ENTRÉES FROIDES & SALADES
+  { id: "hmiss", name: "Hmiss", nameAr: "حميص", category: "entrees-froides", price: 450, visual: "soup" },
+  { id: "metbal", name: "Metbal", nameAr: "متبل", category: "entrees-froides", price: 650, visual: "soup" },
+  { id: "houmous", name: "Houmous", nameAr: "حمص", category: "entrees-froides", price: 600, visual: "soup" },
+  { id: "fettouch", name: "Fettouch", nameAr: "فتوش", category: "entrees-froides", price: 450, visual: "soup" },
+  { id: "coleslaw", name: "Coleslaw", nameAr: "كوسلو", category: "entrees-froides", price: 400, visual: "soup" },
+  { id: "salade-cesar", name: "Salade César", category: "entrees-froides", price: 1350, visual: "soup" },
 
   // BURGERS
   {
@@ -178,27 +195,57 @@ export const products: readonly Product[] = [
   {
     id: "epaule-agneau",
     name: "Épaule d'agneau",
+    nameAr: "كتف الخروف",
     category: "viandes-fumees",
     price: 7000,
-    packs: lambPacks,
+    packs: smokedPacks,
     visual: "lamb-shoulder",
     signature: true,
   },
   {
     id: "lamb-tchang",
     name: "Lamb Tchang",
+    nameAr: "موزات الخروف",
     category: "viandes-fumees",
     price: 7000,
-    packs: lambPacks,
+    packs: smokedPacks,
     visual: "lamb-shank",
   },
   {
     id: "collier-agneau",
     name: "Collier d'agneau",
+    nameAr: "رقبة الخروف",
     category: "viandes-fumees",
     price: 7000,
-    packs: lambPacks,
+    packs: smokedPacks,
     visual: "lamb-neck",
+  },
+  {
+    id: "cotes-agneau",
+    name: "Côtes d'agneau",
+    nameAr: "أضلع الخروف",
+    category: "viandes-fumees",
+    price: 7000,
+    packs: smokedPacks,
+    visual: "lamb-neck",
+  },
+  {
+    id: "short-ribs",
+    name: "Short Ribs",
+    nameAr: "أضلع العجل",
+    category: "viandes-fumees",
+    price: 7000,
+    packs: smokedPacks,
+    visual: "lamb-neck",
+  },
+  {
+    id: "brisket",
+    name: "Brisket",
+    nameAr: "برسكيت",
+    category: "viandes-fumees",
+    price: 7000,
+    packs: smokedPacks,
+    visual: "lamb-shoulder",
   },
   {
     id: "bouzelouf",
@@ -231,7 +278,7 @@ export const products: readonly Product[] = [
     id: "pasta-fettuccine-alfredo",
     name: "Pasta Fettuccine Alfredo",
     category: "poulet-pasta",
-    price: 1500,
+    price: 1550,
     visual: "pasta",
   },
 
