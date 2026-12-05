@@ -6,16 +6,16 @@ import { formatDA } from "../lib/format";
 // Copie indépendante de la carte officielle fournie par le restaurant.
 const SOURCE: Record<string, Array<[name: string, price: number, ar?: string]>> = {
   "Entrées chaudes": [
-    ["Bourek", 250],
-    ["Soupe de lentilles corail", 550],
-    ["Soupe de champignons", 750],
+    ["Bourek", 250, "بوراك"],
+    ["Soupe de lentilles corail", 550, "شوربة العدس"],
+    ["Soupe de champignons", 750, "شوربة الفطر"],
   ],
   "Entrées froides & salades": [
-    ["Hmiss", 450],
-    ["Houmous", 650],
-    ["Metbal", 600],
-    ["Salade grecque", 450],
-    ["Coleslaw", 400],
+    ["Hmiss", 450, "حميص"],
+    ["Metbal", 650, "متبل"],
+    ["Houmous", 600, "حمص"],
+    ["Fettouch", 450, "فتوش"],
+    ["Coleslaw", 400, "كوسلو"],
     ["Salade César", 1350],
   ],
   Burgers: [
@@ -24,9 +24,10 @@ const SOURCE: Record<string, Array<[name: string, price: number, ar?: string]>> 
     ["Smoked Brisket Burger", 1350, "برغر بريسكت مدخّن"],
   ],
   "Viandes fumées": [
-    ["Épaule d'agneau", 7000],
-    ["Lamb Tchang", 7000],
-    ["Collier d'agneau", 7000],
+    ["Épaule d'agneau", 7000, "كتف الخروف"],
+    ["Lamb Tchang", 7000, "موزات الخروف"],
+    ["Collier d'agneau", 7000, "رقبة الخروف"],
+    ["Côtes d'agneau", 7000, "أضلع الخروف"],
     ["Short Ribs", 7000, "أضلع العجل"],
     ["Brisket", 7000, "برسكيت"],
     ["Bouzelouf", 4500, "بوزلوف"],
@@ -68,11 +69,11 @@ test("every product, price and Arabic name matches the source menu — nothing a
     ar: p.nameAr,
   }));
   assert.deepEqual(actual, expected);
-  assert.equal(products.length, 30);
+  assert.equal(products.length, 31);
 });
 
-test("the five pack dishes expose exactly Pack 2/3/4/6 personnes at 7 000 / 8 000 / 9 000 / 12 000 DA", () => {
-  for (const id of ["epaule-agneau", "lamb-tchang", "collier-agneau", "short-ribs", "brisket"]) {
+test("the six pack dishes expose exactly Pack 2/3/4/6 personnes at 7 000 / 8 000 / 9 000 / 12 000 DA", () => {
+  for (const id of ["epaule-agneau", "lamb-tchang", "collier-agneau", "cotes-agneau", "short-ribs", "brisket"]) {
     const p = getProduct(id)!;
     assert.deepEqual(
       p.packs?.map((pk) => [pk.label, pk.price]),
@@ -80,7 +81,7 @@ test("the five pack dishes expose exactly Pack 2/3/4/6 personnes at 7 000 / 8 00
     );
   }
   const withPacks = products.filter((p) => p.packs).map((p) => p.id);
-  assert.deepEqual(withPacks, ["epaule-agneau", "lamb-tchang", "collier-agneau", "short-ribs", "brisket"]);
+  assert.deepEqual(withPacks, ["epaule-agneau", "lamb-tchang", "collier-agneau", "cotes-agneau", "short-ribs", "brisket"]);
 });
 
 test("descriptions only where the source menu provides them", () => {

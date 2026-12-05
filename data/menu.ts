@@ -138,10 +138,11 @@ const smokedPacks: readonly PackOption[] = [
 
 export const products: readonly Product[] = [
   // ENTRÉES CHAUDES
-  { id: "bourek", name: "Bourek", category: "entrees-chaudes", price: 250, visual: "bourek" },
+  { id: "bourek", name: "Bourek", nameAr: "بوراك", category: "entrees-chaudes", price: 250, visual: "bourek" },
   {
     id: "soupe-lentilles-corail",
     name: "Soupe de lentilles corail",
+    nameAr: "شوربة العدس",
     category: "entrees-chaudes",
     price: 550,
     visual: "soup",
@@ -149,17 +150,18 @@ export const products: readonly Product[] = [
   {
     id: "soupe-champignons",
     name: "Soupe de champignons",
+    nameAr: "شوربة الفطر",
     category: "entrees-chaudes",
     price: 750,
     visual: "soup",
   },
 
   // ENTRÉES FROIDES & SALADES
-  { id: "hmiss", name: "Hmiss", category: "entrees-froides", price: 450, visual: "soup" },
-  { id: "houmous", name: "Houmous", category: "entrees-froides", price: 650, visual: "soup" },
-  { id: "metbal", name: "Metbal", category: "entrees-froides", price: 600, visual: "soup" },
-  { id: "salade-grecque", name: "Salade grecque", category: "entrees-froides", price: 450, visual: "soup" },
-  { id: "coleslaw", name: "Coleslaw", category: "entrees-froides", price: 400, visual: "soup" },
+  { id: "hmiss", name: "Hmiss", nameAr: "حميص", category: "entrees-froides", price: 450, visual: "soup" },
+  { id: "metbal", name: "Metbal", nameAr: "متبل", category: "entrees-froides", price: 650, visual: "soup" },
+  { id: "houmous", name: "Houmous", nameAr: "حمص", category: "entrees-froides", price: 600, visual: "soup" },
+  { id: "fettouch", name: "Fettouch", nameAr: "فتوش", category: "entrees-froides", price: 450, visual: "soup" },
+  { id: "coleslaw", name: "Coleslaw", nameAr: "كوسلو", category: "entrees-froides", price: 400, visual: "soup" },
   { id: "salade-cesar", name: "Salade César", category: "entrees-froides", price: 1350, visual: "soup" },
 
   // BURGERS
@@ -193,6 +195,7 @@ export const products: readonly Product[] = [
   {
     id: "epaule-agneau",
     name: "Épaule d'agneau",
+    nameAr: "كتف الخروف",
     category: "viandes-fumees",
     price: 7000,
     packs: smokedPacks,
@@ -202,6 +205,7 @@ export const products: readonly Product[] = [
   {
     id: "lamb-tchang",
     name: "Lamb Tchang",
+    nameAr: "موزات الخروف",
     category: "viandes-fumees",
     price: 7000,
     packs: smokedPacks,
@@ -210,6 +214,16 @@ export const products: readonly Product[] = [
   {
     id: "collier-agneau",
     name: "Collier d'agneau",
+    nameAr: "رقبة الخروف",
+    category: "viandes-fumees",
+    price: 7000,
+    packs: smokedPacks,
+    visual: "lamb-neck",
+  },
+  {
+    id: "cotes-agneau",
+    name: "Côtes d'agneau",
+    nameAr: "أضلع الخروف",
     category: "viandes-fumees",
     price: 7000,
     packs: smokedPacks,
