@@ -108,7 +108,7 @@ export const site: SiteConfig = {
 
   showSetupHints: process.env.NEXT_PUBLIC_SHOW_SETUP_HINTS === "true",
 
-  credit: { name: "Yesir Design", url: "https://yesir-design-web.vercel.app/fr" },
+  credit: { name: "YESIR DESIGN", url: "https://yesir-design-web.vercel.app/fr/projets/meat-love" },
 };
 
 /** Liste des informations encore à fournir. */

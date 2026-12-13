@@ -113,19 +113,19 @@ export function SiteFooter() {
           <p>© Meat Love — Burgers &amp; Grillades. Tous droits réservés.</p>
           <p>{site.services.join(" · ")} · Prix en dinars algériens (DA)</p>
         </div>
-        <p className="mt-4 text-center text-xs text-smoke sm:text-left">
-          Site conçu et développé par{" "}
+        <p className="mt-6 text-center text-xs text-ivory opacity-70">
+          Site créé et maintenu par{" "}
           {site.credit.url ? (
             <a
               href={site.credit.url}
               target="_blank"
               rel="noopener"
-              className="font-semibold text-cream underline-offset-4 transition-colors hover:text-ember-bright hover:underline"
+              className="font-semibold underline-offset-4 transition-colors hover:text-ember-bright hover:underline"
             >
               {site.credit.name}
             </a>
           ) : (
-            <span className="font-semibold text-cream">{site.credit.name}</span>
+            <span className="font-semibold">{site.credit.name}</span>
           )}
         </p>
       </div>
