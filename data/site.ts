@@ -108,8 +108,7 @@ export const site: SiteConfig = {
 
   showSetupHints: process.env.NEXT_PUBLIC_SHOW_SETUP_HINTS === "true",
 
-  // Adresse du site de Yesir Design : à renseigner pour activer le lien.
-  credit: { name: "Yesir Design", url: null },
+  credit: { name: "Yesir Design", url: "https://yesir-design-web.vercel.app/fr" },
 };
 
 /** Liste des informations encore à fournir. */
