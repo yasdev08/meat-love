@@ -55,6 +55,8 @@ export interface SiteConfig {
    * Activer avec NEXT_PUBLIC_SHOW_SETUP_HINTS=true.
    */
   showSetupHints: boolean;
+  /** Crédit du concepteur du site, affiché en pied de page. */
+  credit: { name: string; url: string | null };
 }
 
 function resolveSiteUrl(): string {
@@ -105,6 +107,8 @@ export const site: SiteConfig = {
   timeZone: "Africa/Algiers",
 
   showSetupHints: process.env.NEXT_PUBLIC_SHOW_SETUP_HINTS === "true",
+
+  credit: { name: "Yesir Design", url: "https://yesir-design-web.vercel.app/fr" },
 };
 
 /** Liste des informations encore à fournir. */
